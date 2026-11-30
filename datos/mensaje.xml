@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mensaje>
+
+    <remite nombre="juan" email="juan@gmail.com"></remite>
+
+    <destinatario nombre="pepe" email="pepe@gmail.com"></destinatario>
+
+    <asunto><Felicitación></Felicitación></asunto>
+
+    <parrafo><Felicidades_por_tu_ascenso></Felicidades_por_tu_ascenso></parrafo>
+
+    <parrafo><Un_saludo></Un_saludo></parrafo>
+
+    <comentario>Adios</comentario>
+
+
+</mensaje>

@@ -1,0 +1,19 @@
+[
+  {
+    "id": 101,
+    "nombre": "Laura",
+    "apellido": "Martínez",
+    "edad": 28,
+    "departamento": "Desarrollo",
+    "cargo": "Analista"
+  },
+
+  {
+    "id": 102,
+    "nombre": "Carlos",
+    "apellido": "Gómez",
+    "edad": 35,
+    "departamento": "Marketing",
+    "cargo": "Coordinador"
+  }
+]
